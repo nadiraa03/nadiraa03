@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Nadira 👋
 
-<!--
-**nadiraa03/nadiraa03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Student
 
-Here are some ideas to get you started:
+💻 Interested in:
+- Software Engineering
+- Web Development
+- Artificial Intelligence
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠 Tech Stack:
+- Java
+- HTML
+- CSS
+- JavaScript
+- Next.js
+- MySQL
+- Firebase
+- Git & GitHub
+
+📚 Currently:
+- Building portfolio projects
+- Looking for internships
+
+📫 Email:
+nadiraady@gmail.com
